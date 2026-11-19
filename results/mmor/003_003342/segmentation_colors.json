@@ -1,0 +1,121 @@
+{
+  "classes": [
+    {
+      "id": 0,
+      "name": "background",
+      "rgb": [
+        128,
+        128,
+        128
+      ]
+    },
+    {
+      "id": 1,
+      "name": "anaesthesia_machine",
+      "rgb": [
+        242,
+        61,
+        61
+      ]
+    },
+    {
+      "id": 2,
+      "name": "anesthesiologist",
+      "rgb": [
+        61,
+        114,
+        242
+      ]
+    },
+    {
+      "id": 3,
+      "name": "drape",
+      "rgb": [
+        167,
+        242,
+        61
+      ]
+    },
+    {
+      "id": 4,
+      "name": "instrument_table",
+      "rgb": [
+        242,
+        61,
+        220
+      ]
+    },
+    {
+      "id": 5,
+      "name": "mako_product_specialist",
+      "rgb": [
+        61,
+        242,
+        212
+      ]
+    },
+    {
+      "id": 6,
+      "name": "mako_robot",
+      "rgb": [
+        242,
+        159,
+        61
+      ]
+    },
+    {
+      "id": 7,
+      "name": "monitor",
+      "rgb": [
+        106,
+        61,
+        242
+      ]
+    },
+    {
+      "id": 8,
+      "name": "mps_station",
+      "rgb": [
+        68,
+        242,
+        61
+      ]
+    },
+    {
+      "id": 9,
+      "name": "nurse",
+      "rgb": [
+        242,
+        61,
+        121
+      ]
+    },
+    {
+      "id": 10,
+      "name": "patient",
+      "rgb": [
+        61,
+        174,
+        242
+      ]
+    },
+    {
+      "id": 11,
+      "name": "surgeon",
+      "rgb": [
+        227,
+        242,
+        61
+      ]
+    },
+    {
+      "id": 12,
+      "name": "tracker",
+      "rgb": [
+        204,
+        61,
+        242
+      ]
+    }
+  ]
+}

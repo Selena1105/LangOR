@@ -1,0 +1,76 @@
+{
+  "classes": [
+    {
+      "id": 0,
+      "name": "background",
+      "rgb": [
+        128,
+        128,
+        128
+      ]
+    },
+    {
+      "id": 1,
+      "name": "anaesthesia_machine",
+      "rgb": [
+        242,
+        61,
+        61
+      ]
+    },
+    {
+      "id": 2,
+      "name": "drape",
+      "rgb": [
+        61,
+        114,
+        242
+      ]
+    },
+    {
+      "id": 3,
+      "name": "instrument_table",
+      "rgb": [
+        167,
+        242,
+        61
+      ]
+    },
+    {
+      "id": 4,
+      "name": "nurse",
+      "rgb": [
+        242,
+        61,
+        220
+      ]
+    },
+    {
+      "id": 5,
+      "name": "operating_table",
+      "rgb": [
+        61,
+        242,
+        212
+      ]
+    },
+    {
+      "id": 6,
+      "name": "patient",
+      "rgb": [
+        242,
+        159,
+        61
+      ]
+    },
+    {
+      "id": 7,
+      "name": "surgeon",
+      "rgb": [
+        106,
+        61,
+        242
+      ]
+    }
+  ]
+}
