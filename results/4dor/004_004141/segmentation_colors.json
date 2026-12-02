@@ -1,4 +1,5 @@
 {
+  "overlap_policy": "First matching class in alphabetical order wins.",
   "classes": [
     {
       "id": 0,
@@ -11,7 +12,7 @@
     },
     {
       "id": 1,
-      "name": "anaesthesia_machine",
+      "name": "anaesthesia_equipment",
       "rgb": [
         242,
         61,
@@ -20,7 +21,7 @@
     },
     {
       "id": 2,
-      "name": "drape",
+      "name": "anesthesiologist",
       "rgb": [
         61,
         114,
@@ -29,7 +30,7 @@
     },
     {
       "id": 3,
-      "name": "instrument_table",
+      "name": "assistant_surgeon",
       "rgb": [
         167,
         242,
@@ -38,7 +39,7 @@
     },
     {
       "id": 4,
-      "name": "nurse",
+      "name": "circulator",
       "rgb": [
         242,
         61,
@@ -47,7 +48,7 @@
     },
     {
       "id": 5,
-      "name": "operating_table",
+      "name": "head_surgeon",
       "rgb": [
         61,
         242,
@@ -56,7 +57,7 @@
     },
     {
       "id": 6,
-      "name": "patient",
+      "name": "instrument_table",
       "rgb": [
         242,
         159,
@@ -65,11 +66,29 @@
     },
     {
       "id": 7,
-      "name": "surgeon",
+      "name": "operating_table",
       "rgb": [
         106,
         61,
         242
+      ]
+    },
+    {
+      "id": 8,
+      "name": "patient",
+      "rgb": [
+        68,
+        242,
+        61
+      ]
+    },
+    {
+      "id": 9,
+      "name": "secondary_table",
+      "rgb": [
+        242,
+        61,
+        121
       ]
     }
   ]
